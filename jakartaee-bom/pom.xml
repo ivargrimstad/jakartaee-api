@@ -192,8 +192,8 @@
                 <version>${jakarta.security.enterprise-api.version}</version>
             </dependency>
             <dependency>
-                <groupId>jakarta.enterprise.concurrent</groupId>
-                <artifactId>jakarta.enterprise.concurrent-api</artifactId>
+                <groupId>jakarta.concurrency</groupId>
+                <artifactId>jakarta.concurrency-api</artifactId>
                 <version>${jakarta.concurrency-api.version}</version>
             </dependency>
 
